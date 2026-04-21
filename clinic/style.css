@@ -1,0 +1,536 @@
+   body {
+       font-family: 'Montserrat', Arial, sans-serif;
+       font-family: 'Segoe UI', Arial, sans-serif;
+       margin: 0;
+       background: #f8f9fa;
+       overflow-x: hidden;
+   }
+
+   .navbar-brand img {
+       height: 40px;
+   }
+
+   .hero-section {
+       background: url('./images/dental-concept_926199-2215397.jpg');
+       background-size: cover;
+       background-repeat: no-repeat;
+       color: #fdfbfb;
+
+       height: 90vh;
+       min-height: 400px;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       text-align: center;
+   }
+
+   .hero-section h1 {
+       font-weight: 700;
+       font-size: 40px;
+
+   }
+
+   .hero-section p {
+       font-size: 45px;
+
+
+   }
+
+   .display-text {
+
+       backdrop-filter: blur(5px);
+
+   }
+
+   .hero-section h1,
+   .hero-section p {
+       background: linear-gradient(90deg, #0a0000 0%, #053563 100%);
+       -webkit-background-clip: text;
+       -webkit-text-fill-color: transparent;
+       background-clip: text;
+       color: transparent;
+   }
+
+   .hero-section p {
+       background: linear-gradient(90deg, #000205 60%, #882408 30%);
+       -webkit-background-clip: text;
+       -webkit-text-fill-color: transparent;
+       background-clip: text;
+       color: transparent;
+       font-size: 25px;
+       font-family: "Michroma", sans-serif;
+       font-weight: 700;
+   }
+
+   .hero-section a {
+
+       font-family: "Poppins", sans-serif;
+   }
+
+
+   .header {
+       background: #fff;
+       padding: 30px 0 10px 0;
+       text-align: center;
+       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+   }
+
+   .header h1 {
+       color: #222;
+       font-family: "Michroma", sans-serif;
+       font-size: 25px;
+       margin: 0;
+       font-weight: 700;
+   }
+
+   .header p {
+       color: #05204f;
+       font-weight: 400;
+       margin: 8px 0 0 0;
+       font-family: "Bebas Neue", sans-serif;
+       letter-spacing: 1px;
+       font-size: 30px;
+   }
+
+   .header span {
+       color: #666;
+       margin: 18px auto 0 auto;
+       max-width: 600px;
+       font-size: 15px;
+   }
+
+   .dentist-text h4 {
+       font-family: "Bebas Neue", sans-serif;
+       font-size: 25px;
+       font-weight: 1000;
+       padding-top: 15px;
+       color: #053563;
+   }
+
+   .dentist-text p {
+
+       font-family: "Poppins", sans-serif;
+       font-size: 15px;
+       color: #666;
+
+   }
+
+   .title-1 img {
+       height: 60%;
+       width: 100%;
+
+   }
+
+   .face-text h3 {
+       font-family: "Bebas Neue", sans-serif;
+       font-size: 40px;
+       font-weight: 400;
+       color: #05204f;
+       padding-top: 30px;
+   }
+
+   .face-text h5 {
+       font-family: "Michroma", sans-serif;
+       font-size: 25px;
+       font-weight: 200;
+       color: #000907;
+       padding-bottom: 30px;
+   }
+
+   .border-text a {
+
+       font-family: "Poppins", sans-serif;
+   }
+
+   .border-text p {
+       font-family: "Poppins", sans-serif;
+       font-size: 16px;
+       color: #666;
+   }
+
+   .border-text h5 {
+       font-family: "Michroma", sans-serif;
+       font-size: 20px;
+       font-weight: 200;
+       color: #000907;
+   }
+
+   .general-1 h5 {
+       font-family: "Michroma", sans-serif;
+       font-size: 15px;
+       font-weight: 200;
+       color: #000907;
+       padding-top: 30px;
+   }
+
+   .general-1 p {
+       font-family: "Poppins", sans-serif;
+       font-size: 16px;
+       color: #666;
+   }
+
+   .smile-text {
+       font-family: "Bebas Neue", sans-serif;
+       font-size: 35px;
+       font-weight: 400;
+       color: #05204f;
+       padding-top: 30px;
+   }
+
+   .text-primary {
+       color: #2366d1 !important;
+   }
+
+   .btn-primary {
+       background-color: #2366d1;
+       border: none;
+   }
+
+   .form-control,
+   .form-select {
+       background: #eaf2fa;
+       height: 50px;
+       width: 100%;
+       border: none;
+
+   }
+
+   .form-label {
+       font-family: "Bebas Neue", sans-serif;
+       font-size: 19px;
+       color: black;
+   }
+
+   footer h5 {
+       font-family: "Michroma", sans-serif;
+       font-size: 15px;
+       color: #f3f4f6;
+   }
+
+   .dento {
+       font-family: "Michroma", sans-serif;
+       font-size: 30px;
+       color: #f3f4f6;
+   }
+
+   footer li h5 {
+       font-family: "Poppins", sans-serif;
+       font-size: 16px;
+       color: #666;
+   }
+
+   footer a:hover {
+       color: #0d6efd !important;
+   }
+
+   h2 {
+       font-size: 2.5rem;
+       letter-spacing: -2px;
+   }
+
+   .accordion-button {
+       border-radius: 2rem !important;
+       margin-bottom: 0.5rem;
+       font-weight: 500;
+   }
+
+   .accordion-item {
+       border: none;
+       background: transparent;
+   }
+
+   .appointment-header h6 {
+       font-family: "Bebas Neue", sans-serif;
+       font-size: 30px;
+
+
+       color: #121212;
+   }
+
+   .appointment-header h1 {
+       font-family: "Bebas Neue", sans-serif;
+       font-size: 38px;
+
+   }
+
+   .accordion-body {
+       background: #fff;
+       border-radius: 1rem;
+       margin-bottom: 0.5rem;
+       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+   }
+
+   .find-text {
+       font-family: "Bebas Neue", sans-serif;
+       font-size: 30px;
+       letter-spacing: 1px;
+   }
+
+   /* Responsive adjustments */
+   .hero-section .display-text {
+       text-align: left;
+   }
+
+   @media (max-width: 991.98px) {
+       .hero-section .display-text {
+           text-align: center;
+       }
+
+       .hero-section .row {
+           flex-direction: column;
+       }
+
+       .hero-section .col-8,
+       .hero-section .col-4 {
+           width: 100%;
+           max-width: 100%;
+       }
+
+       .hero-section .col-4 {
+           display: none;
+       }
+
+       .dentist-text .col-4 {
+           width: 100%;
+           margin-bottom: 2rem;
+       }
+   }
+
+   @media (max-width: 767.98px) {
+       .dentist-text {
+           flex-direction: column;
+       }
+
+       .dentist-text .col-4 {
+           width: 100%;
+           margin-bottom: 2rem;
+       }
+
+       .general-1 .col-md-3 {
+           width: 100%;
+           margin-bottom: 2rem;
+       }
+
+       .face-text h3,
+       .face-text h5 {
+           font-size: 1.2rem;
+       }
+   }
+
+   @media (max-width: 575.98px) {
+       .navbar-brand .fs-4 {
+           font-size: 1.5rem !important;
+       }
+
+       .hero-section h1 {
+           font-size: 2rem;
+       }
+
+       .header h1 {
+           font-size: 1.5rem;
+       }
+
+       .header span,
+       .header p {
+           font-size: 1rem;
+       }
+
+       .footer .col-md-4,
+       .footer .col-md-3,
+       .footer .col-md-2 {
+           width: 100%;
+           margin-bottom: 1.5rem;
+       }
+   }
+
+   /* Ensure images are responsive */
+   img {
+       max-width: 100%;
+       height: auto;
+   }
+
+   /* Responsive cards in services */
+   .services,
+   .dentist-text {
+       display: flex;
+       flex-wrap: wrap;
+       gap: 1.5rem;
+   }
+
+   .dentist-text .col-4 {
+       flex: 1 1 300px;
+       min-width: 250px;
+   }
+
+   .services .card {
+       min-width: 220px;
+       flex: 1 1 220px;
+   }
+
+   .service-card {
+       transition: transform 0.2s, box-shadow 0.2s;
+       border-radius: 1rem;
+   }
+
+   .service-card:hover {
+       transform: translateY(-8px) scale(1.03);
+       box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+   }
+
+   .btn-outline-pink {
+       color: #e83e8c;
+       border-color: #e83e8c;
+   }
+
+   .btn-outline-pink:hover,
+   .btn-outline-pink:focus {
+       background: #e83e8c;
+       color: #fff;
+       border-color: #e83e8c;
+   }
+
+   .text-pink {
+       color: #e83e8c !important;
+   }
+
+
+   #button {
+       display: inline-block;
+       background-color: #032135;
+       width: 50px;
+       height: 50px;
+       text-align: center;
+       border-radius: 4px;
+       position: fixed;
+       bottom: 30px;
+       right: 50px;
+       transition: background-color .3s,
+           opacity .5s, visibility .5s;
+       opacity: 0;
+       visibility: hidden;
+       z-index: 1000;
+   }
+
+   #button::after {
+       content: "\f077";
+       font-family: FontAwesome;
+       font-weight: normal;
+       font-style: normal;
+       font-size: 2em;
+       line-height: 50px;
+       color: #fff;
+   }
+
+   #button:hover {
+       cursor: pointer;
+       background-color: #333;
+   }
+
+   #button:active {
+       background-color: #555;
+   }
+
+   #button.show {
+       opacity: 1;
+       visibility: visible;
+   }
+
+   
+   @media (max-width: 767.98px) {
+       .service-card {
+           margin-bottom: 1.5rem;
+       }
+
+       .navbar-brand {
+           font-size: 1.5rem !important;
+       }
+
+       .display-4 {
+           font-size: 2rem !important;
+       }
+   }
+
+   @media (max-width: 767px) {
+       h2 {
+           font-size: 2rem;
+       }
+
+       .container {
+           padding: 1rem;
+       }
+   }
+
+   @media (max-width: 767px) {
+       footer .row>div {
+           text-align: center;
+       }
+
+       footer ul {
+           padding-left: 0;
+       }
+   }
+
+
+   @media (max-width: 1000px) {
+       .services {
+           gap: 20px;
+       }
+
+       .service-card {
+           width: 90vw;
+           max-width: 400px;
+       }
+   }
+
+   @media (max-width: 700px) {
+       .services {
+           flex-direction: column;
+           align-items: center;
+           gap: 24px;
+       }
+
+       .service-card {
+           width: 100%;
+           max-width: 100%;
+       }
+   }
+
+   @media (max-width: 991.98px) {
+       .card-img-top {
+           height: 220px;
+           object-fit: cover;
+       }
+
+       .service-card {
+           margin-bottom: 2rem;
+       }
+   }
+
+   @media (max-width: 767.98px) {
+       .card-img-top {
+           height: 180px;
+       }
+
+       .service-card {
+           margin-bottom: 1.5rem;
+       }
+
+       .card-title {
+           font-size: 1.3rem;
+       }
+   }
+
+   @media (max-width: 575.98px) {
+       .card-img-top {
+           height: 140px;
+       }
+
+       .card-title {
+           font-size: 1.1rem;
+       }
+
+       .container {
+           padding-left: 8px;
+           padding-right: 8px;
+       }
+   }
